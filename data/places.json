@@ -8,6 +8,7 @@
   ],
   "places": [
     {
+      "indoor": false,
       "region": "서울",
       "name": "경복궁",
       "desc": "태조 이성계가 세운 조선의 첫 궁궐",
@@ -16,6 +17,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/98/3487598_image2_1.jpg"
     },
     {
+      "indoor": true,
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "고대부터 근대까지의 유물을 만나는 곳",
@@ -24,6 +26,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/12/3495012_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "서울",
       "name": "남산서울타워",
       "desc": "남산에서 서울 시내를 한눈에 보는 전망대",
@@ -32,6 +35,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/95/3025695_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "넓은 백사장이 펼쳐진 부산의 대표 해변",
@@ -40,6 +44,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/47/4105447_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "부산",
       "name": "감천문화마을",
       "desc": "산비탈에 집들이 계단처럼 늘어선 마을",
@@ -48,6 +53,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/91/3365491_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "부산",
       "name": "태종대",
       "desc": "파도가 깎아 만든 해식동굴과 기암 절벽",
@@ -56,6 +62,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/08/1572808_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "강릉",
       "name": "오죽헌",
       "desc": "율곡 이이가 태어난 조선 시대 한옥",
@@ -64,6 +71,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/15/1185615_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "강릉",
       "name": "경포대",
       "desc": "경포호 북쪽 언덕에 자리한 누각",
@@ -72,6 +80,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/26/3330126_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "강릉",
       "name": "강릉커피거리",
       "desc": "안목해변을 따라 카페가 늘어선 거리",
@@ -80,6 +89,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/93/3557693_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "경주",
       "name": "불국사",
       "desc": "신라의 불교 문화를 간직한 세계유산",
@@ -88,6 +98,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/03/2678603_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "경주",
       "name": "첨성대",
       "desc": "선덕여왕 때 별을 관측하던 천문대",
@@ -96,6 +107,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/01/2656601_image2_1.jpg"
     },
     {
+      "indoor": true,
       "region": "경주",
       "name": "국립경주박물관",
       "desc": "신라의 역사와 문화를 유물로 만나는 곳",
@@ -104,6 +116,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/73/2823173_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "제주",
       "name": "성산일출봉",
       "desc": "바닷속 화산 활동으로 솟아난 봉우리",
@@ -112,6 +125,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/56/3114756_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "제주",
       "name": "협재해수욕장",
       "desc": "고운 백사장과 얕은 바다가 펼쳐진 해변",
@@ -120,6 +134,7 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/66/3096066_image2_1.jpg"
     },
     {
+      "indoor": false,
       "region": "제주",
       "name": "성읍민속마을",
       "desc": "제주의 옛집과 생활 문화를 간직한 마을",

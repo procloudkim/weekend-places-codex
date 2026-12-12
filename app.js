@@ -30,17 +30,27 @@ function illustration(kind) {
     ${scenes[kind] || coast}</svg>`;
 }
 
+const indoor = document.querySelector('#indoor');
+let indoorOnly = false;
+
 function show(region, places) {
+  indoor.setAttribute('aria-pressed', indoorOnly);
+  indoor.onclick = () => {
+    indoorOnly = !indoorOnly;
+    show(region, places);
+  };
   for (const button of nav.children) {
     button.setAttribute('aria-pressed', button.textContent === region);
   }
-  const matches = places.filter(place => place.region === region);
+  const matches = places.filter(place => place.region === region && (!indoorOnly || place.indoor));
   const count = document.createElement('small');
   count.textContent = matches.length + '곳';
   title.replaceChildren(region + ' 추천 여행지', count);
   cards.replaceChildren();
   if (!matches.length) {
-    cards.textContent = region + ' 여행지는 준비 중이에요. 다른 지역을 골라 보세요.';
+    cards.textContent = indoorOnly
+      ? '등록된 실내 여행지가 없어요. ‘실내만’을 끄면 전체 여행지를 볼 수 있어요.'
+      : region + ' 여행지는 준비 중이에요. 다른 지역을 골라 보세요.';
   }
   for (const place of matches) {
     const card = document.createElement('a');
