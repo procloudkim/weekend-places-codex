@@ -13,7 +13,8 @@
       "name": "경복궁",
       "desc": "태조 이성계가 세운 조선의 첫 궁궐",
       "kind": "궁궐",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=87740"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=87740",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/98/3487598_image2_1.jpg"
     },
     {
       "indoor": true,
@@ -21,7 +22,8 @@
       "name": "국립중앙박물관",
       "desc": "고대부터 근대까지의 유물을 만나는 곳",
       "kind": "박물관",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=83891"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=83891",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/12/3495012_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -29,7 +31,8 @@
       "name": "남산서울타워",
       "desc": "남산에서 서울 시내를 한눈에 보는 전망대",
       "kind": "전망대",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88026"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88026",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/95/3025695_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -37,7 +40,8 @@
       "name": "해운대해수욕장",
       "desc": "넓은 백사장이 펼쳐진 부산의 대표 해변",
       "kind": "해변",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=111053"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=111053",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/47/4105447_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -45,7 +49,8 @@
       "name": "감천문화마을",
       "desc": "산비탈에 집들이 계단처럼 늘어선 마을",
       "kind": "마을",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72894"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72894",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/91/3365491_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -53,7 +58,8 @@
       "name": "태종대",
       "desc": "파도가 깎아 만든 해식동굴과 기암 절벽",
       "kind": "해안",
-      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110962"
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110962",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/08/1572808_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -61,7 +67,8 @@
       "name": "오죽헌",
       "desc": "율곡 이이가 태어난 조선 시대 한옥",
       "kind": "고택",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110674"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110674",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/15/1185615_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -69,7 +76,8 @@
       "name": "경포대",
       "desc": "경포호 북쪽 언덕에 자리한 누각",
       "kind": "누각",
-      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110841"
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110841",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/26/3330126_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -77,7 +85,8 @@
       "name": "강릉커피거리",
       "desc": "안목해변을 따라 카페가 늘어선 거리",
       "kind": "거리",
-      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66485"
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66485",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/93/3557693_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -85,7 +94,8 @@
       "name": "불국사",
       "desc": "신라의 불교 문화를 간직한 세계유산",
       "kind": "사찰",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94395"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94395",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/03/2678603_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -93,7 +103,8 @@
       "name": "첨성대",
       "desc": "선덕여왕 때 별을 관측하던 천문대",
       "kind": "천문대",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94442"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94442",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/01/2656601_image2_1.jpg"
     },
     {
       "indoor": true,
@@ -101,7 +112,8 @@
       "name": "국립경주박물관",
       "desc": "신라의 역사와 문화를 유물로 만나는 곳",
       "kind": "박물관",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=111324"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=111324",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/73/2823173_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -109,7 +121,8 @@
       "name": "성산일출봉",
       "desc": "바닷속 화산 활동으로 솟아난 봉우리",
       "kind": "화산",
-      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110731"
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110731",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/56/3114756_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -117,7 +130,8 @@
       "name": "협재해수욕장",
       "desc": "고운 백사장과 얕은 바다가 펼쳐진 해변",
       "kind": "해변",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110946"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110946",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/66/3096066_image2_1.jpg"
     },
     {
       "indoor": false,
@@ -125,7 +139,8 @@
       "name": "성읍민속마을",
       "desc": "제주의 옛집과 생활 문화를 간직한 마을",
       "kind": "마을",
-      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110748"
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110748",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/93/2364393_image2_1.jpg"
     }
   ]
 }

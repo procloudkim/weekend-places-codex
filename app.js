@@ -54,7 +54,15 @@ function show(region, places) {
   }
   for (const place of matches) {
     const card = document.createElement('a');
-    card.innerHTML = illustration(place.kind) + '<article><span></span><h3></h3><p></p></article>';
+    card.innerHTML = '<article><span></span><h3></h3><p></p></article>';
+    const photo = new Image();
+    photo.alt = '';
+    photo.onerror = () => {
+      photo.remove();
+      card.insertAdjacentHTML('afterbegin', illustration(place.kind));
+    };
+    photo.src = place.image;
+    card.prepend(photo);
     card.querySelector('span').textContent = place.kind;
     card.querySelector('h3').textContent = place.name;
     card.querySelector('p').textContent = place.desc;
