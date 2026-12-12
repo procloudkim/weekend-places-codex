@@ -18,6 +18,9 @@ button{font:inherit;font-weight:700;background:white;border:1px solid #dce3ef;co
 button:hover{border-color:#2062ed}
 button[aria-pressed=true]{background:#155ce4;color:white;border-color:transparent;box-shadow:0 4px 10px #155ce428}
 h2{font-size:25px;display:flex;align-items:center;gap:10px;margin-bottom:18px}
+.results{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.results h2{margin:0}
+#indoor{flex:none;padding:7px 15px}
 small{font-size:16px;color:#175ee0}
 section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:24px;margin-bottom:60px}
 a{color:inherit;text-decoration:none;background:white;border-radius:21px;overflow:hidden;box-shadow:0 5px 22px #17396a0d;border:1px solid #e4ebf5}
@@ -54,7 +57,8 @@ article p,section>p{color:#56677f;font-size:15px}
 <main>
 <nav aria-label="지역 선택"></nav>
 <div aria-live="polite">
-<h2></h2><section></section>
+<div class="results"><h2></h2><button id="indoor" aria-pressed="false">실내만</button></div>
+<section></section>
 </div>
 </main>
 <!-- shortcut: file:// blocks fetch, refresh this snapshot when places.json changes. -->
@@ -69,6 +73,7 @@ article p,section>p{color:#56677f;font-size:15px}
   ],
   "places": [
     {
+      "indoor": false,
       "region": "서울",
       "name": "경복궁",
       "desc": "태조 이성계가 세운 조선의 첫 궁궐",
@@ -76,6 +81,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=87740"
     },
     {
+      "indoor": true,
       "region": "서울",
       "name": "국립중앙박물관",
       "desc": "고대부터 근대까지의 유물을 만나는 곳",
@@ -83,6 +89,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=83891"
     },
     {
+      "indoor": false,
       "region": "서울",
       "name": "남산서울타워",
       "desc": "남산에서 서울 시내를 한눈에 보는 전망대",
@@ -90,6 +97,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88026"
     },
     {
+      "indoor": false,
       "region": "부산",
       "name": "해운대해수욕장",
       "desc": "넓은 백사장이 펼쳐진 부산의 대표 해변",
@@ -97,6 +105,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=111053"
     },
     {
+      "indoor": false,
       "region": "부산",
       "name": "감천문화마을",
       "desc": "산비탈에 집들이 계단처럼 늘어선 마을",
@@ -104,6 +113,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72894"
     },
     {
+      "indoor": false,
       "region": "부산",
       "name": "태종대",
       "desc": "파도가 깎아 만든 해식동굴과 기암 절벽",
@@ -111,6 +121,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110962"
     },
     {
+      "indoor": false,
       "region": "강릉",
       "name": "오죽헌",
       "desc": "율곡 이이가 태어난 조선 시대 한옥",
@@ -118,6 +129,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110674"
     },
     {
+      "indoor": false,
       "region": "강릉",
       "name": "경포대",
       "desc": "경포호 북쪽 언덕에 자리한 누각",
@@ -125,6 +137,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110841"
     },
     {
+      "indoor": false,
       "region": "강릉",
       "name": "강릉커피거리",
       "desc": "안목해변을 따라 카페가 늘어선 거리",
@@ -132,6 +145,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66485"
     },
     {
+      "indoor": false,
       "region": "경주",
       "name": "불국사",
       "desc": "신라의 불교 문화를 간직한 세계유산",
@@ -139,6 +153,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94395"
     },
     {
+      "indoor": false,
       "region": "경주",
       "name": "첨성대",
       "desc": "선덕여왕 때 별을 관측하던 천문대",
@@ -146,6 +161,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=94442"
     },
     {
+      "indoor": true,
       "region": "경주",
       "name": "국립경주박물관",
       "desc": "신라의 역사와 문화를 유물로 만나는 곳",
@@ -153,6 +169,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=111324"
     },
     {
+      "indoor": false,
       "region": "제주",
       "name": "성산일출봉",
       "desc": "바닷속 화산 활동으로 솟아난 봉우리",
@@ -160,6 +177,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110731"
     },
     {
+      "indoor": false,
       "region": "제주",
       "name": "협재해수욕장",
       "desc": "고운 백사장과 얕은 바다가 펼쳐진 해변",
@@ -167,6 +185,7 @@ article p,section>p{color:#56677f;font-size:15px}
       "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110946"
     },
     {
+      "indoor": false,
       "region": "제주",
       "name": "성읍민속마을",
       "desc": "제주의 옛집과 생활 문화를 간직한 마을",
