@@ -34,6 +34,10 @@ async function main() {
       for (const key of ['region', 'name', 'desc']) {
         if (typeof place?.[key] !== 'string' || !place[key].trim()) errors.push(`${label}: ${key} 누락 또는 빈 문자열`);
       }
+      if (typeof place?.desc === 'string') {
+        const length = [...place.desc].length;
+        if (length > 30) errors.push(`${label}: desc는 공백 포함 30자 이내여야 합니다 (현재 ${length}자)`);
+      }
       if (typeof place?.indoor !== 'boolean') errors.push(`${label}: indoor는 true 또는 false여야 합니다`);
       try {
         await checkImage(page, place?.image);
