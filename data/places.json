@@ -1,0 +1,73 @@
+{
+  "regions": [
+    "서울",
+    "부산",
+    "강릉",
+    "제주"
+  ],
+  "places": [
+    {
+      "region": "서울",
+      "name": "경복궁",
+      "desc": "태조 이성계가 세운 조선의 첫 궁궐",
+      "kind": "궁궐",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=87740"
+    },
+    {
+      "region": "서울",
+      "name": "국립중앙박물관",
+      "desc": "고대부터 근대까지의 유물을 만나는 곳",
+      "kind": "박물관",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=83891"
+    },
+    {
+      "region": "서울",
+      "name": "남산서울타워",
+      "desc": "남산에서 서울 시내를 한눈에 보는 전망대",
+      "kind": "전망대",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=88026"
+    },
+    {
+      "region": "부산",
+      "name": "해운대해수욕장",
+      "desc": "넓은 백사장이 펼쳐진 부산의 대표 해변",
+      "kind": "해변",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=111053"
+    },
+    {
+      "region": "부산",
+      "name": "감천문화마을",
+      "desc": "산비탈에 집들이 계단처럼 늘어선 마을",
+      "kind": "마을",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=72894"
+    },
+    {
+      "region": "부산",
+      "name": "태종대",
+      "desc": "파도가 깎아 만든 해식동굴과 기암 절벽",
+      "kind": "해안",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110962"
+    },
+    {
+      "region": "강릉",
+      "name": "오죽헌",
+      "desc": "율곡 이이가 태어난 조선 시대 한옥",
+      "kind": "고택",
+      "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=110674"
+    },
+    {
+      "region": "강릉",
+      "name": "경포대",
+      "desc": "경포호 북쪽 언덕에 자리한 누각",
+      "kind": "누각",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110841"
+    },
+    {
+      "region": "강릉",
+      "name": "강릉커피거리",
+      "desc": "안목해변을 따라 카페가 늘어선 거리",
+      "kind": "거리",
+      "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=66485"
+    }
+  ]
+}
