@@ -7,6 +7,8 @@ function illustration(kind) {
   const roof = '<path fill="#203855" d="M-137 0Q-65 4-43-26H43Q65 4 137 0L116 12H-116Z"/><path fill="#236959" d="M-115 12H115L104 21H-104Z"/>';
   const house = '<path fill="#ad4336" d="M-103 20H103V65H-103"/><path stroke="#205549" stroke-width="31" stroke-dasharray="28 10" d="M-90 43H100"/>';
   const scenes = {
+    사찰:`<g transform="translate(180 83)">${house}${roof}<path fill="#dfd4bf" d="M-125 65H125V93H-125Z"/><path fill="#fff1da" d="M-21 65H21L49 113H-49Z"/></g>`,
+    천문대:'<path fill="#d6c5a7" stroke="#a28c70" stroke-width="3" d="M151 49H209Q202 120 235 175H125Q158 120 151 49ZM144 39H216V49H144ZM118 175H242V185H118Z M151 67H209M149 85H211M146 103H214M142 121H218M137 139H223M132 157H228"/><path fill="#514837" d="M169 94H191V118H169Z"/>',
     궁궐: `<g transform="translate(180 111)">${house}${roof}<g transform="translate(0 -37) scale(.79)">${house}${roof}</g>${roof}<path fill="#f5dfb3" d="M-122 65H122V89H-122"/><path fill="#fff3d9" d="M-29 65H29L47 89H-47"/></g>`,
     박물관:'<path fill="#e4cfae" d="M28 177V85L332 67V177H215V112H143V177Z"/><path fill="#50657a" d="M28 119H143V169H28M215 102H332V155H215"/><path fill="#fff2d5" d="M16 86L341 64V78L16 100"/><path fill="#65bdd3" d="M0 180H360V200H0"/>',
     전망대:'<path fill="#fffbef" d="M171 168L177 79H185L191 168"/><path fill="#df5041" d="M179 66V12H183V66M165 65H197V81H165"/><path fill="#253d61" d="M161 60H201L198 73H164M170 56V49H192V56"/><path fill="#215967" d="M0 200Q180 85 360 200"/>',
